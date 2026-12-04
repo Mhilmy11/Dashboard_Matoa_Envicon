@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ED8F35;
+  --color-secondary: #A9D043;
+  --color-dark: #1C2B0E;
+  --color-neutral: #657060;
+  --color-light: #F7FAF0;
+  --color-near: #EAF2D6;
+  --color-secnear: #5F7C25;
+
+  --text-xxs: 10px;
+}
+
+
+.article-content {
+  color: #657060;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.article-content h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1C2B0E;
+  margin: 2rem 0 1rem;
+}
+
+.article-content h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1C2B0E;
+  margin: 2rem 0 1rem;
+}
+
+.article-content h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1C2B0E;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.article-content p {
+  margin: 1rem 0;
+}
+
+.article-content ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin: 1rem 0;
+}
+
+.article-content ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin: 1rem 0;
+}
+
+.article-content li {
+  padding-left: 0.25rem;
+  margin: 0.4rem 0;
+}
+
+.article-content blockquote {
+  border-left: 4px solid #ED8F35;
+  padding: 0.75rem 1rem;
+  margin: 1.5rem 0;
+  background: #F7FAF0;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.article-content a {
+  color: #ED8F35;
+  text-decoration: underline;
+}
+
+.article-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  margin: 1.5rem 0;
+}
